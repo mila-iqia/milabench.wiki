@@ -3,7 +3,7 @@
 * 2 DGX 8xA100 SMX 80Go (the example use the hostnames `cn-d003`and `cn-d004`)
 
 
-# Script used to run milabench
+# Script
 
 The script below configure milabench for both single & multi node benchmarks and run both in one shot.
 **It takes 1h to fully run**.
